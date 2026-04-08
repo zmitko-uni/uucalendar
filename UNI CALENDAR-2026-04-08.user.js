@@ -16,7 +16,7 @@
         //optional
         'uuCloud Operations provozní porada':'#c7c7c7',
         //MNG/important/MY
-        'PSO MNG Synchro Call': '#90ee90',
+        'PSO MNG Synchro Call': '#ff0000',
         'PSO Porada Streamu': '#90ee90',
         'SO Sync call M+R':'#90ee90',
         'PSO Technology 1:1':'#90ee90',
